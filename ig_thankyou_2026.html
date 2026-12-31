@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<style>
+  @font-face{font-family:"Roboto";font-weight:300;src:url("assets/fonts/Roboto-Light.ttf")}
+  @font-face{font-family:"Roboto";font-weight:400;src:url("assets/fonts/Roboto-Regular.ttf")}
+  @font-face{font-family:"Roboto";font-weight:500;src:url("assets/fonts/Roboto-Medium.ttf")}
+  @font-face{font-family:"Roboto";font-weight:700;src:url("assets/fonts/Roboto-Bold.ttf")}
+  @font-face{font-family:"Roboto";font-weight:900;src:url("assets/fonts/Roboto-Black.ttf")}
+  @font-face{font-family:"EBGaramond";font-style:italic;font-weight:400;src:url("assets/fonts/EBGaramond-Italic.otf")}
+  :root{ --sage:#8cc3bc; }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body{margin:0;padding:0}
+  .card{ position:relative; width:1080px; height:1350px; overflow:hidden;
+         font-family:"Roboto",sans-serif; color:#fff; background:#1a1a1a; }
+
+  .photo{ position:absolute; inset:0; background-image:url('assets/ig_bob_scene.jpg');
+          background-size:cover; background-position:50% 30%; }
+  .scrim{ position:absolute; inset:0; background:
+      linear-gradient(to bottom, rgba(16,14,12,.32) 0%, rgba(16,14,12,0) 22%, rgba(16,14,12,0) 34%,
+                      rgba(14,12,11,.58) 55%, rgba(10,9,8,.93) 82%, rgba(8,7,6,.97) 100%); }
+
+  .kick{ position:absolute; top:84px; left:92px; font-weight:700; font-size:18px; letter-spacing:.42em;
+         text-transform:uppercase; color:#fff; text-shadow:0 1px 10px rgba(0,0,0,.5); }
+
+  .block{ position:absolute; left:92px; right:92px; bottom:150px; }
+  .block h1{ font-weight:900; text-transform:uppercase; line-height:.98; letter-spacing:-.01em; font-size:88px;
+             text-shadow:0 2px 22px rgba(0,0,0,.55); }
+  .block h1 .pt{ color:var(--sage); }
+  .rule{ width:92px; height:3px; background:var(--sage); margin:26px 0 24px; box-shadow:0 2px 14px rgba(0,0,0,.5); }
+  .block p{ font-weight:300; font-size:25px; line-height:1.56; max-width:840px; color:#f3efe9;
+            text-shadow:0 1px 12px rgba(0,0,0,.6); }
+  .block p + p{ margin-top:14px; }
+  .sign{ font-family:"EBGaramond",serif; font-style:italic; font-weight:400; font-size:38px; color:#fff;
+         margin-top:24px; text-shadow:0 2px 14px rgba(0,0,0,.55); }
+
+  .foot{ position:absolute; left:92px; right:92px; bottom:80px; display:flex; align-items:center; justify-content:space-between; }
+  .foot .handle{ font-weight:700; font-size:19px; letter-spacing:.28em; text-transform:uppercase; color:#cfe0dd;
+                 text-shadow:0 2px 12px rgba(0,0,0,.6); }
+  .foot .mark{ font-weight:900; font-size:19px; letter-spacing:.3em; color:#fff; text-shadow:0 2px 12px rgba(0,0,0,.6); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="photo"></div>
+    <div class="scrim"></div>
+
+    <div class="kick">PRE — Art of Hair</div>
+
+    <div class="block">
+      <h1>Thank you,<br><span class="pt">2026.</span></h1>
+      <div class="rule"></div>
+      <p>Starting from zero is hard — harder still when you're also learning who you are, as a woman building something of her own.</p>
+      <p>But it grows. Slowly, then all at once. Thank you for every recommendation, every story, every chair you filled — you built this with me.</p>
+      <p>I can't wait for what we create next.</p>
+      <div class="sign">— Zyhra</div>
+    </div>
+
+    <div class="foot">
+      <div class="handle">@pre.munich · München</div>
+      <div class="mark">PRE</div>
+    </div>
+  </div>
+</body>
+</html>
